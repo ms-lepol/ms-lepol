@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I’m currently working on graduating my CS Master @ ULMP, Besançon, France<br>🤝 I’m looking for a PhD in Computer Science starting next September<br>🌱 I’m currently learning about distributed systems and multi-agent systems<br>⚡ Fun fact : Raccoons that live in the city are smarter than those who live in the country.
+🔭 I’m currently working on graduating my CS Master @ ULMP, Besançon, France<br>🤝 I’m starting my PhD in Scheduling starting next September<br>🌱 I’m currently researching on differential privacy especially in SQL systems <br>⚡ Fun fact : Raccoons that live in the city are smarter than those who live in the country.
 
 
 # 💻 Tech Stack:
